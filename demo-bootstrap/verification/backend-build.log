@@ -1,0 +1,171 @@
+ Image backend-swe-demo-backend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 606B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.demo
+#2 transferring dockerfile: 451B done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:25-jre-alpine
+#3 ...
+
+#4 [internal] load metadata for docker.io/library/maven:3.9.16-eclipse-temurin-25-alpine
+#4 DONE 1.8s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:25-jre-alpine
+#3 DONE 3.4s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 147B done
+#5 DONE 0.1s
+
+#6 [internal] load build context
+#6 DONE 0.0s
+
+#7 [build 1/5] FROM docker.io/library/maven:3.9.16-eclipse-temurin-25-alpine@sha256:781f1da87cd3d142e66e47cc149c4582a652fb7f574648206d1e956170c0dc90
+#7 resolve docker.io/library/maven:3.9.16-eclipse-temurin-25-alpine@sha256:781f1da87cd3d142e66e47cc149c4582a652fb7f574648206d1e956170c0dc90 0.1s done
+#7 DONE 0.1s
+
+#8 [stage-1 1/4] FROM docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
+#8 resolve docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
+#8 resolve docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89 0.1s done
+#8 sha256:044db1a1859f68c0bf5300ff7b629becf3ed600d7fa224d803bd7282ba6115c8 0B / 2.46kB 0.2s
+#8 sha256:06b17c4c4df76a2ac24dd6059608e07d111894e1fba36c30931e6e294e09f809 0B / 126B 0.2s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 0B / 62.20MB 0.2s
+#8 sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9 0B / 11.98MB 0.2s
+#8 ...
+
+#6 [internal] load build context
+#6 transferring context: 5.10MB 0.5s done
+#6 DONE 0.6s
+
+#9 [build 2/5] WORKDIR /build
+#9 CACHED
+
+#10 [build 3/5] COPY pom.xml .
+#10 CACHED
+
+#8 [stage-1 1/4] FROM docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
+#8 sha256:044db1a1859f68c0bf5300ff7b629becf3ed600d7fa224d803bd7282ba6115c8 2.46kB / 2.46kB 0.4s done
+#8 sha256:06b17c4c4df76a2ac24dd6059608e07d111894e1fba36c30931e6e294e09f809 126B / 126B 0.6s
+#8 ...
+
+#11 [build 4/5] COPY src ./src
+#11 DONE 0.4s
+
+#8 [stage-1 1/4] FROM docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
+#8 sha256:06b17c4c4df76a2ac24dd6059608e07d111894e1fba36c30931e6e294e09f809 126B / 126B 0.6s done
+#8 sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9 2.10MB / 11.98MB 1.2s
+#8 sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9 5.24MB / 11.98MB 1.4s
+#8 sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9 8.39MB / 11.98MB 1.5s
+#8 sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9 11.98MB / 11.98MB 1.7s done
+#8 extracting sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9
+#8 extracting sha256:377bbf94ed60564f84093f8431f9cfbd5cacd61bf9a0ad556ef77cd3054a91a9 0.6s done
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 3.15MB / 62.20MB 2.7s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 6.29MB / 62.20MB 3.3s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 10.49MB / 62.20MB 3.6s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 13.63MB / 62.20MB 3.9s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 17.83MB / 62.20MB 4.2s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 20.97MB / 62.20MB 4.4s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 25.17MB / 62.20MB 4.7s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 30.41MB / 62.20MB 5.0s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 33.55MB / 62.20MB 5.3s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 37.75MB / 62.20MB 5.6s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 40.89MB / 62.20MB 5.9s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 45.09MB / 62.20MB 6.2s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 48.23MB / 62.20MB 6.3s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 53.48MB / 62.20MB 6.6s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 58.72MB / 62.20MB 6.9s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 62.20MB / 62.20MB 7.1s
+#8 sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 62.20MB / 62.20MB 7.1s done
+#8 extracting sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09
+#8 extracting sha256:d65e121c42aa599f654599f7b37f0bcec25327cd89f35fe2ed0b5981199b3a09 0.9s done
+#8 DONE 8.3s
+
+#12 [build 5/5] RUN mvn -B -ntp -DskipTests package
+#12 3.218 [INFO] Scanning for projects...
+#12 ...
+
+#8 [stage-1 1/4] FROM docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
+#8 extracting sha256:06b17c4c4df76a2ac24dd6059608e07d111894e1fba36c30931e6e294e09f809 0.0s done
+#8 extracting sha256:044db1a1859f68c0bf5300ff7b629becf3ed600d7fa224d803bd7282ba6115c8 0.0s done
+#8 DONE 8.4s
+
+#13 [stage-1 2/4] WORKDIR /app
+#13 DONE 0.3s
+
+#12 [build 5/5] RUN mvn -B -ntp -DskipTests package
+#12 ...
+
+#14 [stage-1 3/4] RUN mkdir -p /catalog-checkpoints && chown 10001:10001 /catalog-checkpoints
+#14 DONE 0.3s
+
+#12 [build 5/5] RUN mvn -B -ntp -DskipTests package
+#12 10.35 [INFO] 
+#12 10.35 [INFO] --------------------------< com.example:demo >--------------------------
+#12 10.35 [INFO] Building demo 0.0.1-SNAPSHOT
+#12 10.35 [INFO]   from pom.xml
+#12 10.35 [INFO] --------------------------------[ jar ]---------------------------------
+#12 40.28 [INFO] 
+#12 40.28 [INFO] --- resources:3.5.0:resources (default-resources) @ demo ---
+#12 42.05 [INFO] Copying 3 resources from src/main/resources to target/classes
+#12 42.07 [INFO] Copying 32 resources from src/main/resources to target/classes
+#12 42.08 [INFO] 
+#12 42.08 [INFO] --- compiler:3.15.0:compile (default-compile) @ demo ---
+#12 44.25 [INFO] Recompiling the module because of changed source code.
+#12 44.26 [INFO] Compiling 524 source files with javac [debug parameters release 25] to target/classes
+#12 46.52 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+#12 46.52 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+#12 46.52 WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+#12 46.52 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+#12 52.86 [INFO] /build/src/main/java/com/example/demo/cart/controller/CartRequestReader.java: Some input files use or override a deprecated API.
+#12 52.86 [INFO] /build/src/main/java/com/example/demo/cart/controller/CartRequestReader.java: Recompile with -Xlint:deprecation for details.
+#12 52.86 [INFO] 
+#12 52.86 [INFO] --- resources:3.5.0:testResources (default-testResources) @ demo ---
+#12 52.88 [INFO] Copying 20 resources from src/test/resources to target/test-classes
+#12 52.89 [INFO] 
+#12 52.89 [INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ demo ---
+#12 52.96 [INFO] Recompiling the module because of changed dependency.
+#12 52.96 [INFO] Compiling 307 source files with javac [debug parameters release 25] to target/test-classes
+#12 60.39 [INFO] /build/src/test/java/com/example/demo/auth/integration/LegacyMigrationIT.java: Some input files use or override a deprecated API.
+#12 60.39 [INFO] /build/src/test/java/com/example/demo/auth/integration/LegacyMigrationIT.java: Recompile with -Xlint:deprecation for details.
+#12 60.39 [INFO] /build/src/test/java/com/example/demo/cart/service/CartTransactionServiceImplTest.java: Some input files use unchecked or unsafe operations.
+#12 60.39 [INFO] /build/src/test/java/com/example/demo/cart/service/CartTransactionServiceImplTest.java: Recompile with -Xlint:unchecked for details.
+#12 60.39 [INFO] 
+#12 60.40 [INFO] --- surefire:3.5.6:test (default-test) @ demo ---
+#12 62.22 [INFO] Tests are skipped.
+#12 62.22 [INFO] 
+#12 62.22 [INFO] --- jar:3.5.1:jar (default-jar) @ demo ---
+#12 64.94 [INFO] Building jar: /build/target/demo-0.0.1-SNAPSHOT.jar
+#12 65.05 [INFO] 
+#12 65.05 [INFO] --- spring-boot:4.1.2:repackage (repackage) @ demo ---
+#12 68.87 [INFO] Replacing main artifact /build/target/demo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+#12 68.87 [INFO] The original artifact has been renamed to /build/target/demo-0.0.1-SNAPSHOT.jar.original
+#12 68.87 [INFO] ------------------------------------------------------------------------
+#12 68.87 [INFO] BUILD SUCCESS
+#12 68.87 [INFO] ------------------------------------------------------------------------
+#12 68.87 [INFO] Total time:  01:05 min
+#12 68.87 [INFO] Finished at: 2026-11-27T03:00:31Z
+#12 68.87 [INFO] ------------------------------------------------------------------------
+#12 DONE 69.1s
+
+#15 [stage-1 4/4] COPY --from=build /build/target/demo-0.0.1-SNAPSHOT.jar /app/backend.jar
+#15 DONE 0.2s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 2.5s done
+#16 exporting manifest sha256:24ec653735d4f748c6c549ae45af1f80336befdc887d7cf77bae3a8d2120b776 0.0s done
+#16 exporting config sha256:9fc6f98d4bf334b46611937e03ec00dd4820428298a5b8841989ed8a32d177da 0.0s done
+#16 exporting attestation manifest sha256:016d46eba48a99cd2506f89c606437edb3a1118315e3c825a0c1492f6c49c420
+#16 exporting attestation manifest sha256:016d46eba48a99cd2506f89c606437edb3a1118315e3c825a0c1492f6c49c420 0.0s done
+#16 exporting manifest list sha256:4f7294c8986fa977a99e9db2be41565e3e61b30df58bee733f2fcf7acee727f8 0.0s done
+#16 naming to docker.io/library/backend-swe-demo-backend:latest done
+#16 unpacking to docker.io/library/backend-swe-demo-backend:latest
+#16 unpacking to docker.io/library/backend-swe-demo-backend:latest 0.5s done
+#16 DONE 3.2s
+
+#17 resolving provenance for metadata file
+#17 DONE 0.0s
+ Image backend-swe-demo-backend Built 

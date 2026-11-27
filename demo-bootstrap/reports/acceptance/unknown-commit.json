@@ -1,0 +1,1 @@
+{"actual_business_rows_after_authoritative_inspection":0,"anchor_preserved":true,"automatic_retry":false,"error_code":"COMMIT_UNKNOWN","marker_not_falsely_completed_or_failed":true,"result":"PASS","scope":"Private fault withholds authoritative identity after controlled rollback, not a claim of real network outage"}

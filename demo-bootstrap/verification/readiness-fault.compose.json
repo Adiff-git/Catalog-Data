@@ -1,0 +1,1 @@
+{"services":{"backend":{"entrypoint":["/bin/sh","-c","exit 42"],"command":[]}}}

@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "image_id": "sha256:43bf4ad1d7355999c260146d53e9079513c1834cdcb6fdafe88a12bc49a20c0f",
+  "importer_digest": "b5d9329cb0b05399fd2fd4276236eaccbfa52670daa43bc0fc265eb441e8d6fd",
+  "scope": "Current image/source identity and scoped runtime checks; full-profile acceptance pending",
+  "native_host_lifecycle": "DEFERRED_BY_USER"
+}

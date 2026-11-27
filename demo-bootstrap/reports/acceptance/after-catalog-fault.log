@@ -1,0 +1,29 @@
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+VERIFIED
+VERIFIED
+ Container backend-swe-demo-backend-1 Stopping 
+ Container backend-swe-demo-backend-1 Stopped 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+VERIFIED
+VERIFIED
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+VERIFIED
+VERIFIED
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+VERIFIED
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+UNSEEDED
+ Container backend-swe-demo-verifier-migrator-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-migrator-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+VERIFIED
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Creating 
+ Container backend-swe-demo-verifier-3c31c069-e487-476a-95f4-817702fc08e5 Created 
+{"code":"IMPORT_FAILED","message":"Business import rolled back; tracked assets and saved anchor are retained for normal retry","result":"FAIL"}
+

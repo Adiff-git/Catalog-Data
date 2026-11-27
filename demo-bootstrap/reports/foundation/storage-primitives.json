@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "tasks": [
+    "T013",
+    "T014"
+  ],
+  "checks": [
+    "intended/verified ledger roundtrip",
+    "existing four-field checkpoint readback",
+    "control ledger excluded from image glob",
+    "non-owned key rejection",
+    "corrupt checkpoint rejection without deletion"
+  ],
+  "uid": 10001,
+  "network": "none",
+  "real_s3_integration": "NOT_YET_EXECUTED"
+}

@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "task": "T019",
+  "image_id": "sha256:54d023e88f6e4077f27caa95c2ef48b79747ecbda32331b6f3c889421be03ca7",
+  "checks": [
+    "persisted attempt and UTC anchor reused",
+    "completed user activity and ledger preserved",
+    "changed actual migration history rejected"
+  ],
+  "scope": "ephemeral probe database only; no application import/reset"
+}

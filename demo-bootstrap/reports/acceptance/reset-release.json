@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "old_release": "c037952bccc496376b425be2046c0afc75dd87aa26ca3999a1c432acf5956ebd",
+  "new_release": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "all_approved_payload_files_identical": true,
+  "scope_identical": true,
+  "source_inventory_identical": true,
+  "fixes": [
+    "retire old attempt atomically on completed fresh cleanup",
+    "honor matching saved reset before classifying replacement database"
+  ]
+}

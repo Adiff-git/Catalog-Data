@@ -1,0 +1,12 @@
+{
+  "task": "T005",
+  "result": "PASS",
+  "configuration_file": ".env.example",
+  "real_env_local_read_or_modified": false,
+  "private_directory_ignored": true,
+  "additional_ignore_patterns": [
+    "dist/",
+    "*.egg-info/"
+  ],
+  "example_sha256": "ac0db54340aba6765f9e2e0759fd8a4ec45146e42f3ac722e40f42960c624512"
+}

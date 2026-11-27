@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "scope": "Existing backend Flyway and internal readiness on new dedicated empty target; no business import",
+  "host": "Windows PowerShell operational driver; native Bash lifecycle remains unverified",
+  "published_ports": 0,
+  "database": "backend_demo",
+  "bucket": "backend-demo-images",
+  "project": "backend-swe-demo"
+}

@@ -1,0 +1,29 @@
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+VERIFIED
+VERIFIED
+ Container backend-swe-demo-backend-1 Stopping 
+ Container backend-swe-demo-backend-1 Stopped 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+VERIFIED
+VERIFIED
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+VERIFIED
+VERIFIED
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+VERIFIED
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+INTERRUPTED
+ Container backend-swe-demo-verifier-migrator-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-migrator-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+VERIFIED
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Creating 
+ Container backend-swe-demo-verifier-653c0d0d-8928-4430-99b1-21b6a3764386 Created 
+REPORT_WRITE_FAILED: Dataset is committed (initialized=true); report persistence failed; do not reset
+

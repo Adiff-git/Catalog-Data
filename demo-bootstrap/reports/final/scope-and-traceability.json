@@ -1,0 +1,154 @@
+{
+  "result": "PASS_WITH_DECLARED_VERIFICATION_GAPS",
+  "requirements": {
+    "FR-001": {
+      "status": "PARTIAL_USER_DEFERRED",
+      "evidence": "acceptance/confirmation.json"
+    },
+    "FR-002": {
+      "status": "PASS",
+      "evidence": "us2/reset-isolation.json"
+    },
+    "FR-003": {
+      "status": "PASS",
+      "evidence": "final/negative-states.json"
+    },
+    "FR-004": {
+      "status": "PASS",
+      "evidence": "acceptance/final-initial.json"
+    },
+    "FR-005": {
+      "status": "PASS",
+      "evidence": "acceptance/commit-acknowledgement.json"
+    },
+    "FR-006": {
+      "status": "PASS",
+      "evidence": "final/scope-checkpoint.json"
+    },
+    "FR-007": {
+      "status": "PASS",
+      "evidence": "final/scope-checkpoint.json"
+    },
+    "FR-008": {
+      "status": "PASS",
+      "evidence": "latest.json"
+    },
+    "FR-009": {
+      "status": "PASS",
+      "evidence": "us3/dataset-coverage.json"
+    },
+    "FR-010": {
+      "status": "PASS",
+      "evidence": "acceptance/api-activity.json"
+    },
+    "FR-011": {
+      "status": "PASS",
+      "evidence": "acceptance/reset-release.json"
+    },
+    "FR-012": {
+      "status": "PASS",
+      "evidence": "us3/dataset-coverage.json"
+    },
+    "FR-013": {
+      "status": "PASS",
+      "evidence": "acceptance/reset-release.json"
+    },
+    "FR-014": {
+      "status": "PASS",
+      "evidence": "us3/dataset-coverage.json"
+    },
+    "FR-015": {
+      "status": "PASS",
+      "evidence": "us2/interrupted-fresh.json"
+    },
+    "FR-016": {
+      "status": "PASS",
+      "evidence": "final/negative-states.json"
+    },
+    "FR-017": {
+      "status": "PARTIAL_NATIVE_CHECKOUT_DEFERRED",
+      "evidence": "us1/recovery-concurrency.json"
+    },
+    "FR-018": {
+      "status": "PASS",
+      "evidence": "us1/normal-repeat.json"
+    },
+    "FR-019": {
+      "status": "PASS_WITH_FRONTEND_UNEXECUTED",
+      "evidence": "us3/frontend-journeys.json"
+    },
+    "SC-001": {
+      "status": "PASS",
+      "evidence": "us1/normal-repeat.json"
+    },
+    "SC-002": {
+      "status": "PASS",
+      "evidence": "us2/reset-isolation.json"
+    },
+    "SC-003": {
+      "status": "PASS",
+      "evidence": "latest.json"
+    },
+    "SC-004": {
+      "status": "PASS",
+      "evidence": "acceptance/final-initial.json"
+    },
+    "SC-005": {
+      "status": "PASS",
+      "evidence": "us3/dataset-coverage.json"
+    },
+    "SC-006": {
+      "status": "PASS",
+      "evidence": "final/scope-checkpoint.json"
+    },
+    "SC-007": {
+      "status": "PARTIAL_NATIVE_CHECKOUT_DEFERRED",
+      "evidence": "us1/recovery-concurrency.json"
+    },
+    "SC-008": {
+      "status": "PASS_EXPLICIT_UNEXECUTED_FRONTEND",
+      "evidence": "us3/frontend-journeys.json"
+    }
+  },
+  "protected_scope": {
+    "result": "PASS",
+    "protected_tracked_drift": [],
+    "source_drift": [],
+    "source_files_unchanged": 1512,
+    "human_candidate_approval": "APPROVED_BY_USER",
+    "release": "demo-v3",
+    "native_host_bash": "DEFERRED_BY_USER",
+    "frontend_acceptance": "UNEXECUTED",
+    "full_profile_acceptance": "SEE_CURRENT_OPERATIONAL_EVIDENCE"
+  },
+  "secret_scan": {
+    "result": "PASS",
+    "scanned_files": 158,
+    "configured_secret_values_checked": 5,
+    "findings": [],
+    "secret_values_recorded": false,
+    "scope": "Scoped public tooling/docs/config examples and private operational reports; actual credential files/backups intentionally excluded"
+  },
+  "usage_scope": {
+    "access_audience": [
+      "TEAM_MEMBERS",
+      "INSTRUCTOR"
+    ],
+    "commercial_use_allowed": false,
+    "copyright_clearance_status": "UNVERIFIED",
+    "future_permission_verification_required": true,
+    "permission_evidence_status": "UNVERIFIED",
+    "public_redistribution_approved": false,
+    "public_redistribution_verification": "NOT_APPLICABLE_CURRENT_SCOPE",
+    "scope_decision_status": "COMPLETE",
+    "usage_scope": "PRIVATE_NONCOMMERCIAL_UNIVERSITY_COURSE"
+  },
+  "existing_secrets_preserved": true,
+  "native_gaps": [
+    "T018: native Linux/WSL2 host lifecycle (user-deferred)",
+    "T032: full public Bash starts from different native checkouts (user-deferred); actual daemon contention/stale sentinel checks passed"
+  ],
+  "frontend": "UNEXECUTED",
+  "checklist_markers": "UNCHANGED_READ_ONLY",
+  "committed_or_pushed": false
+}

@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "task": "T017",
+  "checks": [
+    "Compose target validation",
+    "external host bind rejection",
+    "positive bounded timeouts",
+    "sanitized atomic reports",
+    "credential field/URL rejection",
+    "Bash syntax"
+  ],
+  "host_startup_integration": "BLOCKED_PENDING_LINUX_WSL_BASH",
+  "source_files": {
+    "scripts/start-dev.sh": "f5f1776e9aec760459e6bf9b4f63b6db66597d66d56f907929ca8fbaf7e9a8ab",
+    "tools/demo-bootstrap/bootstrap.py": "0a8ec3e3b0abe146880f030c253554f7657b247a7e4bf7f90f4df19365554c4e",
+    "tools/demo-bootstrap/storage.py": "5462fefa896c714aef6fe325816242ded01232bbff3346f0ca5e1e0721929890"
+  }
+}

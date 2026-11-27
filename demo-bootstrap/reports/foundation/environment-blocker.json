@@ -1,0 +1,14 @@
+{
+  "task": "T018",
+  "status": "BLOCKED",
+  "cause": "Only docker-desktop WSL system distro is installed; no user Linux/WSL2 Bash verification host is available. Windows Docker daemon is usable with tool elevation.",
+  "user_response": "I will provide a Linux/WSL2 Bash environment for verification.",
+  "verified": "Linux non-root helper runtime, source integrity, metadata/capabilities in tmpfs PostgreSQL, ledger/checkpoint primitives, real daemon lock reservation, Compose overlay, Bash syntax",
+  "unverified": [
+    "actual start-dev.sh host lifecycle on Linux",
+    "actual start-dev.sh host lifecycle on WSL2",
+    "full application startup/import/reset/frontend/Maven verification"
+  ],
+  "application_database_reset_or_imported": false,
+  "public_entrypoint_status": "Foundations only; exits nonzero until US1 runtime integration is implemented."
+}

@@ -1,0 +1,275 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< com.example:demo >--------------------------
+[INFO] Building demo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ demo ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 32 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ demo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 525 source files with javac [debug parameters release 25] to target\classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/main/java/com/example/demo/cart/controller/CartRequestReader.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/main/java/com/example/demo/cart/controller/CartRequestReader.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/main/java/com/example/demo/documentation/OpenApiConfiguration.java: C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo\src\main\java\com\example\demo\documentation\OpenApiConfiguration.java uses unchecked or unsafe operations.
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/main/java/com/example/demo/documentation/OpenApiConfiguration.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ demo ---
+[INFO] Copying 20 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ demo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 307 source files with javac [debug parameters release 25] to target\test-classes
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/test/java/com/example/demo/auth/integration/LegacyMigrationIT.java: Some input files use or override a deprecated API.
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/test/java/com/example/demo/auth/integration/LegacyMigrationIT.java: Recompile with -Xlint:deprecation for details.
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/test/java/com/example/demo/cart/service/CartTransactionServiceImplTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /C:/Users/TrinhThanh/Downloads/SE_Project/Backend-SWE/demo/src/test/java/com/example/demo/cart/service/CartTransactionServiceImplTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.demo.auth.security.AuthConfigurationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.467 s -- in com.example.demo.auth.security.AuthConfigurationTest
+[INFO] Running com.example.demo.catalog.controller.CatalogSecurityBaselineTest
+15:11:04.698 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.catalog.controller.CatalogSecurityBaselineTest]: CatalogSecurityBaselineTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:05.004 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.catalog.controller.CatalogSecurityBaselineTest
+15:11:05.007 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.catalog.controller.CatalogSecurityBaselineTest]: CatalogSecurityBaselineTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:05.022 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.catalog.controller.CatalogSecurityBaselineTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-27T15:11:05.423+07:00  INFO 14232 --- [demo] [           main] c.e.d.c.c.CatalogSecurityBaselineTest    : Starting CatalogSecurityBaselineTest using Java 25.0.4.1 with PID 14232 (started by TrinhThanh in C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo)
+2026-11-27T15:11:05.425+07:00  INFO 14232 --- [demo] [           main] c.e.d.c.c.CatalogSecurityBaselineTest    : No active profile set, falling back to 1 default profile: "default"
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\TrinhThanh\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-11-27T15:11:10.076+07:00  INFO 14232 --- [demo] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-27T15:11:10.076+07:00  INFO 14232 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-27T15:11:10.078+07:00  INFO 14232 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-27T15:11:10.153+07:00  INFO 14232 --- [demo] [           main] c.e.d.c.c.CatalogSecurityBaselineTest    : Started CatalogSecurityBaselineTest in 5.068 seconds (process running for 6.967)
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.925 s -- in com.example.demo.catalog.controller.CatalogSecurityBaselineTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ demo ---
+[INFO] Building jar: C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo\target\demo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.1.2:repackage (repackage) @ demo ---
+[INFO] Replacing main artifact C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo\target\demo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo\target\demo-0.0.1-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- failsafe:3.5.6:integration-test (default) @ demo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.demo.auth.integration.AuthenticationFlowIT
+15:11:13.678 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.auth.integration.AuthenticationFlowIT]: AuthenticationFlowIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:13.935 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.auth.integration.AuthenticationFlowIT
+15:11:14.026 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.auth.integration.AuthenticationFlowIT]: AuthenticationFlowIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:14.026 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.auth.integration.AuthPostgresTestSupport]: AuthPostgresTestSupport does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:14.028 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.demo.user.integration.PostgresTestSupport]: PostgresTestSupport does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:14.033 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.auth.integration.AuthenticationFlowIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-27T15:11:14.438+07:00  INFO 10116 --- [demo] [           main] c.e.d.a.i.AuthenticationFlowIT           : Starting AuthenticationFlowIT using Java 25.0.4.1 with PID 10116 (started by TrinhThanh in C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo)
+2026-11-27T15:11:14.439+07:00  INFO 10116 --- [demo] [           main] c.e.d.a.i.AuthenticationFlowIT           : The following 2 profiles are active: "test", "identity-test"
+2026-11-27T15:11:17.109+07:00  INFO 10116 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-27T15:11:17.728+07:00  INFO 10116 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 603 ms. Found 35 JPA repository interfaces.
+2026-11-27T15:11:18.680+07:00  INFO 10116 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-27T15:11:18.785+07:00  INFO 10116 --- [demo] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-11-27T15:11:18.789+07:00  INFO 10116 --- [demo] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-11-27T15:11:18.800+07:00  INFO 10116 --- [demo] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-11-27T15:11:19.057+07:00  INFO 10116 --- [demo] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-11-27T15:11:19.431+07:00  INFO 10116 --- [demo] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-11-27T15:11:19.432+07:00  INFO 10116 --- [demo] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-11-27T15:11:19.452+07:00  INFO 10116 --- [demo] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.8.0
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 15583 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-11-27T15:11:19.575+07:00  INFO 10116 --- [demo] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-11-27T15:11:19.685+07:00  INFO 10116 --- [demo] [           main] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2026-11-27T15:11:19.882+07:00  INFO 10116 --- [demo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 312298c31af0f375852a6e2d52d983ba5ee116c7b30685a3d9957c7d82974ac9
+2026-11-27T15:11:20.289+07:00  INFO 10116 --- [demo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.7138575S
+2026-11-27T15:11:20.298+07:00  INFO 10116 --- [demo] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-11-27T15:11:20.298+07:00  INFO 10116 --- [demo] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-11-27T15:11:20.299+07:00  INFO 10116 --- [demo] [           main] org.testcontainers.DockerClientFactory   : ?? Docker server version should be at least 1.6.0
+2026-11-27T15:11:20.299+07:00  INFO 10116 --- [demo] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
+2026-11-27T15:11:20.437+07:00  INFO 10116 --- [demo] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: 5fc57f5359709bd11c9d6d497b95be5830dbb9f0ade4d8231304d64b51b5bca9
+2026-11-27T15:11:22.645+07:00  INFO 10116 --- [demo] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT2.3455955S
+2026-11-27T15:11:22.646+07:00  INFO 10116 --- [demo] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:55452/backend_test?loggerLevel=OFF)
+2026-11-27T15:11:23.233+07:00  INFO 10116 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-27T15:11:23.237+07:00  INFO 10116 --- [demo] [onnection-adder] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
+2026-11-27T15:11:23.380+07:00  INFO 10116 --- [demo] [onnection-adder] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: 2070210b2355ea0026ff77312fb7836378925b663f5f89691a51a48034984432
+2026-11-27T15:11:25.458+07:00  INFO 10116 --- [demo] [onnection-adder] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT2.2213073S
+2026-11-27T15:11:25.458+07:00  INFO 10116 --- [demo] [onnection-adder] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:55456/backend_test?loggerLevel=OFF)
+2026-11-27T15:11:25.516+07:00  INFO 10116 --- [demo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:55456/backend_test?loggerLevel=OFF (PostgreSQL 17.12)
+2026-11-27T15:11:25.619+07:00  INFO 10116 --- [demo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-11-27T15:11:25.623+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 30 migrations (execution time 00:00.046s)
+2026-11-27T15:11:25.644+07:00  INFO 10116 --- [demo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-11-27T15:11:25.714+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-11-27T15:11:25.727+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create catalog core"
+2026-11-27T15:11:25.788+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - create product images"
+2026-11-27T15:11:25.838+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - enforce catalog relationships"
+2026-11-27T15:11:25.868+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - create users"
+2026-11-27T15:11:25.894+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - create addresses"
+2026-11-27T15:11:25.922+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - authorities and username policy"
+2026-11-27T15:11:25.965+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - authentication sessions"
+2026-11-27T15:11:25.999+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - image uploads"
+2026-11-27T15:11:26.030+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - user profile images"
+2026-11-27T15:11:26.054+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - create wishlist items"
+2026-11-27T15:11:26.095+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - catalog data enhancement"
+2026-11-27T15:11:26.135+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "12 - product image attachments"
+2026-11-27T15:11:26.162+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "13 - email google auth"
+2026-11-27T15:11:26.315+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "14 - remove request rate limiting"
+2026-11-27T15:11:26.369+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "15 - catalog search support"
+2026-11-27T15:11:26.421+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "16 - catalog search matching"
+2026-11-27T15:11:26.441+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "17 - catalog search fuzzy typo guard"
+2026-11-27T15:11:26.459+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "18 - catalog search normalization v2"
+2026-11-27T15:11:26.479+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "19 - catalog description token cache"
+2026-11-27T15:11:26.505+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "20 - user behavior events"
+2026-11-27T15:11:26.533+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "21 - create carts"
+2026-11-27T15:11:26.574+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "22 - cart quantity limit 999"
+2026-11-27T15:11:26.595+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "23 - customer order management"
+2026-11-27T15:11:26.651+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "24 - customer checkout"
+2026-11-27T15:11:26.696+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "25 - inventory management"
+2026-11-27T15:11:26.763+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "26 - voucher support"
+2026-11-27T15:11:26.854+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "27 - product reviews"
+2026-11-27T15:11:26.891+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "28 - catalog sale pricing"
+2026-11-27T15:11:26.931+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "29 - variant option identity"
+2026-11-27T15:11:26.957+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "30 - direct sale order snapshots"
+2026-11-27T15:11:27.005+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 30 migrations to schema "public", now at version v30 (execution time 00:00.823s)
+2026-11-27T15:11:27.174+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-27T15:11:27.246+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-27T15:11:27.681+07:00  INFO 10116 --- [demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-27T15:11:27.767+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:55456/backend_test?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: backend_test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-27T15:11:29.076+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-27T15:11:29.143+07:00  INFO 10116 --- [demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-27T15:11:29.222+07:00  INFO 10116 --- [demo] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-27T15:11:31.802+07:00  INFO 10116 --- [demo] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name domainUserDetailsService
+2026-11-27T15:11:32.677+07:00  INFO 10116 --- [demo] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-27T15:11:32.677+07:00  INFO 10116 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-27T15:11:32.680+07:00  INFO 10116 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-11-27T15:11:32.776+07:00  INFO 10116 --- [demo] [           main] c.e.d.a.i.AuthenticationFlowIT           : Started AuthenticationFlowIT in 18.647 seconds (process running for 19.974)
+2026-11-27T15:11:32.780+07:00  WARN 10116 --- [demo] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-27T15:11:32.780+07:00  WARN 10116 --- [demo] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\TrinhThanh\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-11-27T15:11:35.186+07:00  INFO 10116 --- [demo] [           main] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 1942 ms
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.17 s -- in com.example.demo.auth.integration.AuthenticationFlowIT
+[INFO] Running com.example.demo.behavior.BehaviorIT
+2026-11-27T15:11:36.687+07:00  INFO 10116 --- [demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.demo.behavior.BehaviorIT]: BehaviorIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-27T15:11:36.759+07:00  INFO 10116 --- [demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.behavior.BehaviorIT
+2026-11-27T15:11:36.761+07:00  INFO 10116 --- [demo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.demo.behavior.BehaviorIT]: BehaviorIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-27T15:11:36.763+07:00  INFO 10116 --- [demo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.behavior.BehaviorIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-27T15:11:36.788+07:00  INFO 10116 --- [demo] [           main] com.example.demo.behavior.BehaviorIT     : Starting BehaviorIT using Java 25.0.4.1 with PID 10116 (started by TrinhThanh in C:\Users\TrinhThanh\Downloads\SE_Project\Backend-SWE\demo)
+2026-11-27T15:11:36.788+07:00  INFO 10116 --- [demo] [           main] com.example.demo.behavior.BehaviorIT     : The following 1 profile is active: "test"
+2026-11-27T15:11:37.449+07:00  INFO 10116 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-27T15:11:37.617+07:00  INFO 10116 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 167 ms. Found 35 JPA repository interfaces.
+2026-11-27T15:11:38.110+07:00  INFO 10116 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-27T15:11:38.148+07:00  INFO 10116 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-27T15:11:38.183+07:00  INFO 10116 --- [demo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:55456/backend_test?loggerLevel=OFF (PostgreSQL 17.12)
+2026-11-27T15:11:38.290+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 30 migrations (execution time 00:00.064s)
+2026-11-27T15:11:38.373+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 30
+2026-11-27T15:11:38.377+07:00  INFO 10116 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-11-27T15:11:38.539+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-27T15:11:38.576+07:00  INFO 10116 --- [demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-27T15:11:38.592+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:55456/backend_test?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: backend_test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-27T15:11:38.963+07:00  INFO 10116 --- [demo] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-27T15:11:39.006+07:00  INFO 10116 --- [demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-27T15:11:39.759+07:00  INFO 10116 --- [demo] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name domainUserDetailsService
+2026-11-27T15:11:40.137+07:00  INFO 10116 --- [demo] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-27T15:11:40.138+07:00  INFO 10116 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-27T15:11:40.139+07:00  INFO 10116 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-27T15:11:40.169+07:00  INFO 10116 --- [demo] [           main] com.example.demo.behavior.BehaviorIT     : Started BehaviorIT in 3.401 seconds (process running for 27.368)
+2026-11-27T15:11:40.171+07:00  WARN 10116 --- [demo] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-27T15:11:40.171+07:00  WARN 10116 --- [demo] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-27T15:11:50.613+07:00  INFO 10116 --- [demo] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-27T15:11:50.613+07:00  INFO 10116 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-27T15:11:50.615+07:00  INFO 10116 --- [demo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-27T15:11:53.130+07:00  INFO 10116 --- [demo] [           main] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 2511 ms
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.60 s -- in com.example.demo.behavior.BehaviorIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- failsafe:3.5.6:verify (default) @ demo ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:20 min
+[INFO] Finished at: 2026-11-27T15:11:55+07:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,120 @@
+ Image backend-swe-demo-backend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 606B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.demo
+#2 transferring dockerfile: 451B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/maven:3.9.16-eclipse-temurin-25-alpine
+#3 DONE 1.9s
+
+#4 [internal] load metadata for docker.io/library/eclipse-temurin:25-jre-alpine
+#4 DONE 1.9s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 147B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 DONE 0.0s
+
+#7 [stage-1 1/4] FROM docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89
+#7 resolve docker.io/library/eclipse-temurin:25-jre-alpine@sha256:69c2a26e9894016e274c880fa542956d005b3755f84db765145185e87405bd89 0.1s done
+#7 DONE 0.1s
+
+#8 [build 1/5] FROM docker.io/library/maven:3.9.16-eclipse-temurin-25-alpine@sha256:781f1da87cd3d142e66e47cc149c4582a652fb7f574648206d1e956170c0dc90
+#8 resolve docker.io/library/maven:3.9.16-eclipse-temurin-25-alpine@sha256:781f1da87cd3d142e66e47cc149c4582a652fb7f574648206d1e956170c0dc90 0.1s done
+#8 DONE 0.1s
+
+#6 [internal] load build context
+#6 transferring context: 111.94kB 0.1s done
+#6 DONE 0.1s
+
+#9 [build 2/5] WORKDIR /build
+#9 CACHED
+
+#10 [build 3/5] COPY pom.xml .
+#10 CACHED
+
+#11 [build 4/5] COPY src ./src
+#11 DONE 0.3s
+
+#12 [build 5/5] RUN mvn -B -ntp -DskipTests package
+#12 1.723 [INFO] Scanning for projects...
+#12 8.878 [INFO] 
+#12 8.878 [INFO] --------------------------< com.example:demo >--------------------------
+#12 8.878 [INFO] Building demo 0.0.1-SNAPSHOT
+#12 8.878 [INFO]   from pom.xml
+#12 8.878 [INFO] --------------------------------[ jar ]---------------------------------
+#12 47.51 [INFO] 
+#12 47.51 [INFO] --- resources:3.5.0:resources (default-resources) @ demo ---
+#12 50.13 [INFO] Copying 3 resources from src/main/resources to target/classes
+#12 50.14 [INFO] Copying 32 resources from src/main/resources to target/classes
+#12 50.15 [INFO] 
+#12 50.15 [INFO] --- compiler:3.15.0:compile (default-compile) @ demo ---
+#12 53.11 [INFO] Recompiling the module because of changed source code.
+#12 53.12 [INFO] Compiling 525 source files with javac [debug parameters release 25] to target/classes
+#12 55.45 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+#12 55.45 WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+#12 55.45 WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+#12 55.45 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+#12 62.05 [INFO] /build/src/main/java/com/example/demo/cart/controller/CartRequestReader.java: Some input files use or override a deprecated API.
+#12 62.05 [INFO] /build/src/main/java/com/example/demo/cart/controller/CartRequestReader.java: Recompile with -Xlint:deprecation for details.
+#12 62.05 [INFO] /build/src/main/java/com/example/demo/documentation/OpenApiConfiguration.java: /build/src/main/java/com/example/demo/documentation/OpenApiConfiguration.java uses unchecked or unsafe operations.
+#12 62.05 [INFO] /build/src/main/java/com/example/demo/documentation/OpenApiConfiguration.java: Recompile with -Xlint:unchecked for details.
+#12 62.05 [INFO] 
+#12 62.05 [INFO] --- resources:3.5.0:testResources (default-testResources) @ demo ---
+#12 62.07 [INFO] Copying 20 resources from src/test/resources to target/test-classes
+#12 62.09 [INFO] 
+#12 62.09 [INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ demo ---
+#12 62.17 [INFO] Recompiling the module because of changed dependency.
+#12 62.17 [INFO] Compiling 307 source files with javac [debug parameters release 25] to target/test-classes
+#12 70.22 [INFO] /build/src/test/java/com/example/demo/auth/integration/LegacyMigrationIT.java: Some input files use or override a deprecated API.
+#12 70.22 [INFO] /build/src/test/java/com/example/demo/auth/integration/LegacyMigrationIT.java: Recompile with -Xlint:deprecation for details.
+#12 70.22 [INFO] /build/src/test/java/com/example/demo/cart/service/CartTransactionServiceImplTest.java: Some input files use unchecked or unsafe operations.
+#12 70.22 [INFO] /build/src/test/java/com/example/demo/cart/service/CartTransactionServiceImplTest.java: Recompile with -Xlint:unchecked for details.
+#12 70.22 [INFO] 
+#12 70.22 [INFO] --- surefire:3.5.6:test (default-test) @ demo ---
+#12 72.31 [INFO] Tests are skipped.
+#12 72.31 [INFO] 
+#12 72.31 [INFO] --- jar:3.5.1:jar (default-jar) @ demo ---
+#12 77.37 [INFO] Building jar: /build/target/demo-0.0.1-SNAPSHOT.jar
+#12 77.48 [INFO] 
+#12 77.48 [INFO] --- spring-boot:4.1.2:repackage (repackage) @ demo ---
+#12 84.38 [INFO] Replacing main artifact /build/target/demo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+#12 84.38 [INFO] The original artifact has been renamed to /build/target/demo-0.0.1-SNAPSHOT.jar.original
+#12 84.38 [INFO] ------------------------------------------------------------------------
+#12 84.38 [INFO] BUILD SUCCESS
+#12 84.38 [INFO] ------------------------------------------------------------------------
+#12 84.39 [INFO] Total time:  01:22 min
+#12 84.39 [INFO] Finished at: 2026-11-27T07:58:10Z
+#12 84.39 [INFO] ------------------------------------------------------------------------
+#12 DONE 84.7s
+
+#13 [stage-1 2/4] WORKDIR /app
+#13 CACHED
+
+#14 [stage-1 3/4] RUN mkdir -p /catalog-checkpoints && chown 10001:10001 /catalog-checkpoints
+#14 CACHED
+
+#15 [stage-1 4/4] COPY --from=build /build/target/demo-0.0.1-SNAPSHOT.jar /app/backend.jar
+#15 DONE 0.1s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 2.2s done
+#16 exporting manifest sha256:d98d90e4d569038524ce86ab4c9873d1e5d47f7acb41734554ea30233dcd8456 0.0s done
+#16 exporting config sha256:52b90bfe8c13723048ec0943ff2f300417f85bc76350793bbb14bbb3f588ad69 0.0s done
+#16 exporting attestation manifest sha256:9f4096b4f5465bac62b3b73412f91934ea2b08579425cdc85563ac3874a31d5e
+#16 exporting attestation manifest sha256:9f4096b4f5465bac62b3b73412f91934ea2b08579425cdc85563ac3874a31d5e 0.0s done
+#16 exporting manifest list sha256:5e70cfd53ce4f87604d04eeadcd98c528a710d1244e9437142acbd4151f03756 0.0s done
+#16 naming to docker.io/library/backend-swe-demo-backend:latest done
+#16 unpacking to docker.io/library/backend-swe-demo-backend:latest
+#16 unpacking to docker.io/library/backend-swe-demo-backend:latest 0.4s done
+#16 DONE 2.9s
+
+#17 resolving provenance for metadata file
+#17 DONE 0.0s
+ Image backend-swe-demo-backend Built 

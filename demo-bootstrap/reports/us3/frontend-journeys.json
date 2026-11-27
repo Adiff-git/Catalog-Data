@@ -1,0 +1,17 @@
+{
+  "result": "UNEXECUTED",
+  "reason": "No frontend URL, build, or frontend project is available in the supplied workspace; sibling directories are AI-SWE and Backend-SWE",
+  "backend_api_acceptance": "Tracked separately; backend responses cannot establish frontend success",
+  "journeys": [
+    "normal login/profile/default address",
+    "browse/search/filter/pagination/supported sorting",
+    "product-specific variants",
+    "successful checkout",
+    "stock failures",
+    "voucher eligibility and limits",
+    "owned order history/cancellation",
+    "eligible reviews and wishlist",
+    "behavior history"
+  ],
+  "credentials_recorded": false
+}

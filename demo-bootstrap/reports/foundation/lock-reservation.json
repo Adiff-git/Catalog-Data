@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "task": "T012",
+  "checks": [
+    "atomic daemon-name reservation",
+    "second claimant rejected",
+    "invocation ownership verified"
+  ],
+  "bash_host_integration": "NOT_YET_VERIFIED",
+  "application_resources_changed": false
+}

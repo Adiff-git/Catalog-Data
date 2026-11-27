@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "anchor": "2026-11-27T04:55:08.317104+00:00",
+  "all_public_table_digests_unchanged": true,
+  "sequences_unchanged": true,
+  "imported_this_run": 0,
+  "backend_ready": true,
+  "actual_api_checks": 103,
+  "native_host_bash": "DEFERRED_BY_USER",
+  "evidence": [
+    "acceptance/before-repeat.json",
+    "acceptance/after-repeat.json",
+    "acceptance/api-activity.json",
+    "acceptance/normal-repeat.log"
+  ]
+}

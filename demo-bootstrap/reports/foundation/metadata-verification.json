@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "tasks": [
+    "T010",
+    "T011",
+    "T015"
+  ],
+  "capabilities": {
+    "database": "backend_demo",
+    "encoding": "UTF8",
+    "can_create": true,
+    "database_user": "backend",
+    "icu_compatible": true,
+    "pg_trgm_available": true,
+    "pg_trgm_installed": null
+  },
+  "checks": [
+    "available uninstalled pg_trgm accepted",
+    "metadata singleton/state/completion constraints enforced",
+    "unseeded/interrupted/completed classification",
+    "foreign nonempty data rejected",
+    "changed importer rejected",
+    "installed pg_trgm 1.6/public accepted after migration"
+  ],
+  "runtime": "PostgreSQL pinned repository image, non-root UID70, isolated tmpfs cluster; helper UID10001 shared only probe network namespace",
+  "application_database_touched": false,
+  "persistent_volume_used": false,
+  "probe_cleanup": "completed by exact verified container ID"
+}

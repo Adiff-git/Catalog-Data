@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "scope": "Controlled stopped sentinel on actual daemon",
+  "age_based_reclamation": false,
+  "contender_rejected": true,
+  "exact_token_checked": true,
+  "cross_checkout_native_bash": "DEFERRED_BY_USER"
+}

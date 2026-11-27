@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "scope": "Actual owned ordinary backend deliberately exits before readiness after committed import",
+  "initialized": true,
+  "backend_ready": false,
+  "controlled_exit_code": 42,
+  "automatic_reset": false,
+  "next": "Explicit normal retry restores original backend configuration"
+}

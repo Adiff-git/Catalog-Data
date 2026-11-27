@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "scope": "Isolated temporary S3 only; not full-profile reset acceptance",
+  "checks": [
+    "interrupted upload and same-content retry",
+    "root/archive restore-source control",
+    "exact ledger-owned cleanup",
+    "non-owned object/checkpoint preservation",
+    "owned reimport",
+    "live checkpoint conflict refusal"
+  ],
+  "application_bucket_touched": false,
+  "database_reset": false,
+  "storage_source_sha256": "9df750bf0a84ded32ad056d8a07df4c1e85af87ff4b6959967dc6afd9873a596"
+}

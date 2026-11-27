@@ -1,0 +1,82 @@
+{
+  "result": "RESOLVED",
+  "policy": "P-32 exact Git manifest hashes",
+  "files": [
+    {
+      "file": "data/approvals/amazon_import_approved_1500.csv",
+      "expected": "5044b880bdc19174592cca7e0c948d7239567cab1b625e6d67bbe9af8e2c1ef2",
+      "git_blob_sha256": "5044b880bdc19174592cca7e0c948d7239567cab1b625e6d67bbe9af8e2c1ef2",
+      "snapshot_sha256": "5044b880bdc19174592cca7e0c948d7239567cab1b625e6d67bbe9af8e2c1ef2",
+      "working_sha256": "5044b880bdc19174592cca7e0c948d7239567cab1b625e6d67bbe9af8e2c1ef2",
+      "canonical_matches_git": true,
+      "canonical_matches_manifest": true,
+      "working_matches_manifest": true,
+      "git_lf_to_crlf_matches_manifest": true
+    },
+    {
+      "file": "data/category_mapping.json",
+      "expected": "48f1dc636587c15779c68928898b43b940ee181eafa51648b699fe852ef8cb40",
+      "git_blob_sha256": "48f1dc636587c15779c68928898b43b940ee181eafa51648b699fe852ef8cb40",
+      "snapshot_sha256": "6e192d1e11f65f9660869fe36d1ef9db0fb3eb61ccf440e9e304481b1fb5fd68",
+      "working_sha256": "6e192d1e11f65f9660869fe36d1ef9db0fb3eb61ccf440e9e304481b1fb5fd68",
+      "canonical_matches_git": false,
+      "canonical_matches_manifest": false,
+      "working_matches_manifest": false,
+      "git_lf_to_crlf_matches_manifest": false
+    },
+    {
+      "file": "data/products.jsonl",
+      "expected": "6c5dead52ce5691a3277126ff8ee9c588da70e085dae095b4e2bd0bb829e74b9",
+      "git_blob_sha256": "6c5dead52ce5691a3277126ff8ee9c588da70e085dae095b4e2bd0bb829e74b9",
+      "snapshot_sha256": "ff4e6704b954213b1f774cee8e962db181d5993a139a80d14231b449dee78e38",
+      "working_sha256": "ff4e6704b954213b1f774cee8e962db181d5993a139a80d14231b449dee78e38",
+      "canonical_matches_git": false,
+      "canonical_matches_manifest": false,
+      "working_matches_manifest": false,
+      "git_lf_to_crlf_matches_manifest": false
+    },
+    {
+      "file": "data/specifications.jsonl",
+      "expected": "b74cbdd2c2f15d415280a17352ed4025dc126d89fae19b1201a4d579d7b2506d",
+      "git_blob_sha256": "b74cbdd2c2f15d415280a17352ed4025dc126d89fae19b1201a4d579d7b2506d",
+      "snapshot_sha256": "b512340b02a880d91f471b3d775a1adcd718b91f5b2e3eae899ed7710b4ce306",
+      "working_sha256": "b512340b02a880d91f471b3d775a1adcd718b91f5b2e3eae899ed7710b4ce306",
+      "canonical_matches_git": false,
+      "canonical_matches_manifest": false,
+      "working_matches_manifest": false,
+      "git_lf_to_crlf_matches_manifest": false
+    },
+    {
+      "file": "data/variants.jsonl",
+      "expected": "701bdd7986ab8110e64d58f9b55cbbe88edcb1c27b4c8a9dba9a00e73088b0c5",
+      "git_blob_sha256": "701bdd7986ab8110e64d58f9b55cbbe88edcb1c27b4c8a9dba9a00e73088b0c5",
+      "snapshot_sha256": "9bd0b101607a845936e4ae9214f52888c3b33608bcf812bff2b44f08ccdec2af",
+      "working_sha256": "9bd0b101607a845936e4ae9214f52888c3b33608bcf812bff2b44f08ccdec2af",
+      "canonical_matches_git": false,
+      "canonical_matches_manifest": false,
+      "working_matches_manifest": false,
+      "git_lf_to_crlf_matches_manifest": false
+    },
+    {
+      "file": "manifests/image_manifest.json",
+      "expected": "ca16d60e98adf2ac560c442c428dd792e8e11d9f0f43c5909cb990b4edd58d9d",
+      "git_blob_sha256": "ca16d60e98adf2ac560c442c428dd792e8e11d9f0f43c5909cb990b4edd58d9d",
+      "snapshot_sha256": "97ad7a326c314de954656f3ad778f7ea94812b98a81e5ac3ec0ea3bb16795ee9",
+      "working_sha256": "97ad7a326c314de954656f3ad778f7ea94812b98a81e5ac3ec0ea3bb16795ee9",
+      "canonical_matches_git": false,
+      "canonical_matches_manifest": false,
+      "working_matches_manifest": false,
+      "git_lf_to_crlf_matches_manifest": false
+    }
+  ],
+  "cause": "git archive inherited Windows core.autocrlf checkout conversion; source Git blobs are correct",
+  "resolution": "Use git -c core.autocrlf=false archive; do not weaken checksum policy",
+  "literal_archive_manifest_checks": {
+    "data/approvals/amazon_import_approved_1500.csv": true,
+    "data/category_mapping.json": true,
+    "data/products.jsonl": true,
+    "data/specifications.jsonl": true,
+    "data/variants.jsonl": true,
+    "manifests/image_manifest.json": true
+  }
+}

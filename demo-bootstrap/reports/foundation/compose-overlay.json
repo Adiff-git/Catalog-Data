@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "task": "T016",
+  "helper_user": "10001:10001",
+  "helper_published_ports": 0,
+  "source_and_artifact_readonly": true,
+  "project": "backend-swe-demo",
+  "effective_secret_values_emitted": false,
+  "containers_started": false
+}

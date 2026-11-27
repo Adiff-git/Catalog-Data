@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "scope": "Actual second Docker create while approved import holds global daemon sentinel",
+  "contender_exit": 1,
+  "sentinel_unchanged": true,
+  "business_mutation_attempted": false,
+  "cross_checkout_public_bash": "UNEXECUTED_NATIVE_BASH_DEFERRED"
+}

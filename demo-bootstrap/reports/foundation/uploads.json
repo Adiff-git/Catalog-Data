@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "task": "T021",
+  "image_id": "sha256:54d023e88f6e4077f27caa95c2ef48b79747ecbda32331b6f3c889421be03ca7",
+  "checks": [
+    "signed conditional PUT",
+    "checkpoint and object readback",
+    "identical skip",
+    "missing owned object repair",
+    "conflicting bytes preserved",
+    "unowned identical object rejected"
+  ],
+  "scope": "isolated ephemeral S3 probe; no application bucket touched",
+  "host_bash_verification": "DEFERRED_BY_USER"
+}

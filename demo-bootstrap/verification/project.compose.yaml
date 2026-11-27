@@ -1,0 +1,4 @@
+services:
+  backend:
+    environment:
+      COMPOSE_PROJECT_NAME: backend-swe-demo

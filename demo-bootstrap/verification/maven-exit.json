@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "command": "mvnw.cmd verify",
+  "scope": "Unrestricted existing repository test discovery and packaging; no skip flags",
+  "host": "Windows Java 25.0.4.1",
+  "finished_utc": "2026-11-27T03:24:38.6080493Z"
+}

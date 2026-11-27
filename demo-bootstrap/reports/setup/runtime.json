@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "python": "3.12.16",
+  "uid": 10001,
+  "packages": {
+    "psycopg": "3.3.9",
+    "psycopg-binary": "3.3.9",
+    "boto3": "1.44.12",
+    "botocore": "1.44.12",
+    "Pillow": "13.0.0",
+    "bcrypt": "5.0.0",
+    "s3transfer": "0.19.3",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "jmespath": "1.1.0",
+    "urllib3": "2.8.0",
+    "typing-extensions": "4.16.0"
+  },
+  "webp_codec": true,
+  "bcrypt_cost10_roundtrip": true,
+  "network": "none",
+  "application_infrastructure_started": false,
+  "image_id": "sha256:a64dcb3a13f8c585a6076f3f6a7db38dc2ca61d8448b4695e7a91ba5c09874db",
+  "command": "docker run --rm -i --network none --entrypoint python backend-swe-demo-bootstrap:local -",
+  "platform": "linux/amd64",
+  "wsl_kernel": "6.18.33.2-microsoft-standard-WSL2"
+}

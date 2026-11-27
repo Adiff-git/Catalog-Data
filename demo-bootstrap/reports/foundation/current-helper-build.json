@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "image": "backend-swe-demo-bootstrap:local",
+  "image_id": "sha256:9e60b0ef7849e277d85cc0168267e5be010856e14ab034965eb3f0efdca3b733",
+  "checks": [
+    "current helper module imports",
+    "UID 10001",
+    "WebP codec",
+    "BCrypt cost 10 roundtrip"
+  ],
+  "network": "none",
+  "host_bash_verification": "PENDING_USER_ENVIRONMENT"
+}

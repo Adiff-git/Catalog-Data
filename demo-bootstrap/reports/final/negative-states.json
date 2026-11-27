@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "artifact_digest": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "anchor": "2026-11-27T06:32:14.555763+00:00",
+  "evidence": [
+    "acceptance/unknown-commit.json",
+    "acceptance/commit-acknowledgement.json",
+    "acceptance/postcommit-readiness.json",
+    "acceptance/database-negatives.json",
+    "acceptance/storage-checks.json",
+    "acceptance/input-negatives.json",
+    "acceptance/importer-mismatch.json",
+    "acceptance/ownership-negative.json",
+    "acceptance/confirmation.json",
+    "final/secret-scan.json"
+  ],
+  "report_write_failure": "Expected REPORT_WRITE_FAILED after authoritative recovered commit; final normal recovered without reset",
+  "fault_scope": "Exact controlled fixtures only; database metadata/history/collation changes rolled back; no disabled constraints or trigger bypasses",
+  "native_host_limits": [
+    "T018: native Linux/WSL2 host lifecycle (user-deferred)",
+    "T032: full public Bash starts from different native checkouts (user-deferred); actual daemon contention/stale sentinel checks passed"
+  ]
+}

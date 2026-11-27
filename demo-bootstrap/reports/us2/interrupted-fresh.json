@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "artifact_digest": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "anchor": "2026-11-27T06:32:14.555763+00:00",
+  "evidence": [
+    "acceptance/reset-intent.json",
+    "acceptance/reset-boundaries.json",
+    "acceptance/after-catalog-rollback.json",
+    "acceptance/constraint-failure.json",
+    "acceptance/final-initial.json"
+  ],
+  "saved_confirmed_intent_resumed": true,
+  "deleted_database_not_misreported_rolled_back": true,
+  "new_anchor_retained_across_import_retries": true
+}

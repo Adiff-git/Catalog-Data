@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "artifact_digest": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "importer_digest": "43d99e0bb95418f06c430a44085bfab3eefd3bae949def70b305a667df5fd6c0",
+  "host_source_matches_release": true,
+  "startup_sha256": "c9d87f010adad90a90d68c2e7a2e572bb8a08fa06c651373f076c27d5f0c62c3",
+  "dependency_lock_sha256": "bccac66924a30235cf27324d4a0d15ba71de4fb006b07cca1c2f3772f731d2af",
+  "source_revision": "c5dcfaabdf61b244783d46a1403107e19cd2b02c",
+  "working_git_head": "4156f9b410fdf0a469cb49ec2203127045714bdb",
+  "actual_branch": "feature/product-detail-additional-infor",
+  "helper_image_id": "sha256:794647520c4b5cbdd218797c9b21c050ae7aec9018e44a37def205a821496f6f",
+  "non_root_uid": 10001
+}

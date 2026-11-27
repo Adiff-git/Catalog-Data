@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "backup": ".private\\demo-bootstrap\\backups\\env.local.before-bootstrap",
+  "original_sha256": "74994c3d7f679a5e0b565a7adaed8098d51055e35ffbc6011ad0f41565b69e68",
+  "configured_sha256": "b72debca3922098a1f9d0443db5081e53b5d2f36b3fe3880db7d94ab859d1194",
+  "existing_secret_values_preserved": true,
+  "changed_or_added_keys": [
+    "COMPOSE_PROJECT_NAME",
+    "DEMO_BOOTSTRAP_ARTIFACT",
+    "DEMO_BOOTSTRAP_PASSWORD",
+    "LOCAL_DB_NAME",
+    "LOCAL_STORAGE_BUCKET"
+  ],
+  "artifact": "demo-v3",
+  "secret_values_recorded": false
+}

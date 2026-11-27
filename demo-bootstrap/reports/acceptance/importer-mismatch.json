@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "case": "actual old image with new reviewed artifact",
+  "error_code": "IMPORTER_INCOMPATIBLE",
+  "exit_code": 4,
+  "network": "none",
+  "database_or_storage_calls": 0,
+  "tested_incompatible_image_id": "sha256:43bf4ad1d7355999c260146d53e9079513c1834cdcb6fdafe88a12bc49a20c0f"
+}

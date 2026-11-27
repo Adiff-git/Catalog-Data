@@ -1,0 +1,21 @@
+{
+  "result": "PARTIAL_NATIVE_CHECKOUT_DEFERRED",
+  "executed_result": "PASS",
+  "artifact_digest": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "anchor": "2026-11-27T06:32:14.555763+00:00",
+  "evidence": [
+    "acceptance/asset-faults.json",
+    "acceptance/after-catalog-rollback.json",
+    "acceptance/constraint-failure.json",
+    "acceptance/unknown-commit.json",
+    "acceptance/commit-acknowledgement.json",
+    "acceptance/postcommit-readiness.json",
+    "acceptance/lock-contention.json",
+    "acceptance/stale-lock.json"
+  ],
+  "unexecuted": [
+    "T018: native Linux/WSL2 host lifecycle (user-deferred)",
+    "T032: full public Bash starts from different native checkouts (user-deferred); actual daemon contention/stale sentinel checks passed"
+  ],
+  "no_automatic_retry_or_reset": true
+}

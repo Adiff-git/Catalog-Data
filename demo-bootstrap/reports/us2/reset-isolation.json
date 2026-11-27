@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "scope": "Windows/Docker full-profile operational driver; native Bash host deferred",
+  "artifact_digest": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "old_anchor": "2026-11-27T04:55:08.317104+00:00",
+  "new_anchor": "2026-11-27T06:32:14.555763+00:00",
+  "only_backend_demo_recreated": true,
+  "postgres_volume_preserved": true,
+  "nonowned_fixture_survived_reset_and_recreation": true,
+  "original_variant_errors": 0,
+  "evidence": [
+    "acceptance/reset-boundaries.json",
+    "acceptance/postgres-volume-after.json",
+    "acceptance/storage-recreation.json",
+    "acceptance/final-initial.json",
+    "acceptance/confirmation.json"
+  ]
+}

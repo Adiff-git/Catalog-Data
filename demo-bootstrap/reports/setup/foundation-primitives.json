@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "tasks": [
+    "T006",
+    "T007",
+    "T008",
+    "T009"
+  ],
+  "evidence": [
+    "source-verification.json",
+    "runtime.json"
+  ],
+  "checks": [
+    "unsafe paths rejected",
+    "duplicate JSON rejected",
+    "cloud endpoint rejected",
+    "bounded timeouts",
+    "rule count arithmetic",
+    "fixed-stream reproducibility",
+    "UTC month clamping including leap year",
+    "price factor/upper-cap boundaries",
+    "stable logical identities"
+  ],
+  "source_snapshot_command": "git -c core.autocrlf=false -C data/Catalog-Data archive --format=tar <approved revision>",
+  "source_snapshot_initial_failure": "Resolved archive newline conversion; checksum policy unchanged",
+  "business_profile_generated": false,
+  "application_services_started": false
+}

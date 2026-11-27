@@ -1,0 +1,85 @@
+{
+  "result": "PASS",
+  "scope": "Live Swagger HTML/assets/schema plus actual normal login and authenticated data query; no browser rendering claim",
+  "final_metadata": false,
+  "base_url": "http://127.0.0.1:18081",
+  "documented_paths": 53,
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/swagger-ui/index.html",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/swagger-ui/swagger-ui-bundle.js",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/swagger-ui/swagger-initializer.js",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v3/api-docs/swagger-config",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/v3/api-docs",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/products?page=1&size=1&sort=price-asc",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/me",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "method": "POST",
+      "path": "/v3/api-docs",
+      "status": 401,
+      "expected": 401
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/me",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/me/orders?page=0&size=1&sort=placedAt%2Cdesc",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 204,
+      "expected": 204
+    }
+  ],
+  "credentials_tokens_or_response_bodies_saved": false,
+  "server_urls": [
+    "http://127.0.0.1:18081"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "command": "mvnw.cmd verify",
+  "tested_source_sha256": {
+    "demo/src/main/java/com/example/demo/common/config/OpenApiConfiguration.java": "6b14459d3bc8a974ed26ec91f194e200b7705d3f195a99bf55b501ed9856349d",
+    "demo/src/main/java/com/example/demo/auth/config/AuthSecurityConfiguration.java": "d7affd338365c8b034a5865caacb5c2099226fd1c1e53945cc876312f1263c40",
+    "demo/src/main/java/com/example/demo/behavior/BehaviorController.java": "763ace809072fea94a6f4ed627f4c1abdab69db0317607a37da28b01f07667b8",
+    "demo/src/main/resources/application.properties": "efd75a42153724e3b09cb3a42fcd4353c0235cc27271139a5d3ff5c5c83b7b77",
+    "demo/src/test/java/com/example/demo/auth/integration/AuthenticationFlowIT.java": "ee25e457bd3e9bdaaf3e5acd08e7c8d3739fc2109927b5d0483be22ef2aef9d1"
+  },
+  "note": "Unrestricted run started with this source snapshot; any subsequent isolated documentation fix receives targeted rerun and separately identified source."
+}

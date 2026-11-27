@@ -1,0 +1,40 @@
+{
+  "active_session": null,
+  "expected_exit": "Nonzero after deliberate post-commit REPORT_WRITE failure; inspect authoritative COMPLETED rather than blindly retry",
+  "log": ".private/demo-bootstrap/reports/acceptance/final-commit-report-fault.log",
+  "artifact": "demo-v3",
+  "artifact_digest": "a393fc633883079bc4795a72a490ce3e6b9d63588f588447ef43a86cc1b0058c",
+  "image": "backend-swe-demo-bootstrap:reset-fix",
+  "image_id": "sha256:794647520c4b5cbdd218797c9b21c050ae7aec9018e44a37def205a821496f6f",
+  "importer_digest": "43d99e0bb95418f06c430a44085bfab3eefd3bae949def70b305a667df5fd6c0",
+  "fresh_anchor": "2026-11-27T06:32:14.555763+00:00",
+  "first_anchor": "2026-11-27T04:55:08.317104+00:00",
+  "private_env": ".private/demo-bootstrap/verification/demo.env",
+  "original_env_local": "Now configured with dedicated v3 settings; original bytes preserved in ignored backups/env.local.before-bootstrap; existing secret values unchanged",
+  "helper_config": ".private/demo-bootstrap/verification/helper.compose.json",
+  "next_steps": [
+    "No implementation or local acceptance work remains for the authorized Windows/Docker scope. Native T018 and native cross-checkout T032 remain user-deferred; frontend requires an actual supplied project/build/URL. No automatic further reset."
+  ],
+  "already_passed_reports": [
+    "us1/normal-repeat.json",
+    "acceptance/first-initial.json",
+    "acceptance/api-activity.json",
+    "acceptance/database-negatives.json",
+    "acceptance/storage-checks.json",
+    "acceptance/reset-boundaries.json",
+    "acceptance/storage-recreation.json",
+    "acceptance/postgres-volume-after.json",
+    "acceptance/asset-faults.json",
+    "acceptance/constraint-failure.json",
+    "acceptance/unknown-commit.json",
+    "acceptance/input-negatives.json",
+    "acceptance/importer-mismatch.json",
+    "acceptance/anchor-fix.json",
+    "acceptance/reset-release.json",
+    "final/maven-verify.json"
+  ],
+  "acceptance_session": null,
+  "acceptance_script": ".private/demo-bootstrap/verification/final-acceptance.ps1",
+  "public_helper_image": "backend-swe-demo-bootstrap:local now tags the verified reset-fix image",
+  "current_state": "Acceptance complete; healthy backend; 58/60 tasks closed with native user-deferred gaps; frontend UNEXECUTED"
+}

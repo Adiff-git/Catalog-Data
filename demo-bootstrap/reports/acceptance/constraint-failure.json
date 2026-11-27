@@ -1,0 +1,1 @@
+{"actual_error":{"constraint":"ck_product_variants_base_price","sqlstate":"23514"},"anchor":"2026-11-27T06:32:14.555763+00:00","anchor_preserved":true,"attempt_preserved":true,"business_rows_after_rollback":0,"result":"PASS","scope":"Real full-artifact graph transport with one private invalid staging price; no artifact changes or disabled safeguards"}

@@ -1,0 +1,1 @@
+{"completed_cleanup_retires_previous_attempt_atomically":true,"incomplete_cleanup_retains_previous_attempt":true,"new_attempt_allowed":true,"result":"PASS","scope":"Real atomic ledger writes in isolated temporary directory; no application resource mutation"}

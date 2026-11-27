@@ -1,0 +1,11 @@
+{
+  "name": "backend-swe-demo_postgres-data",
+  "created_at": "2026-11-27T02:59:00Z",
+  "labels": {
+    "com.docker.compose.config-hash": "1c438c43f2a1ee1869000c6bbe63020623a70a00f887520f4f92baf1d2417045",
+    "com.docker.compose.project": "backend-swe-demo",
+    "com.docker.compose.version": "5.5.1",
+    "com.docker.compose.volume": "postgres-data"
+  },
+  "scope": "Existing dedicated PostgreSQL volume before fresh verification"
+}

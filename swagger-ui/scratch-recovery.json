@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "scope": "Repair after Maven clean encountered an old scratch checkout under build output",
+  "restored_commit": "633aa14542c9373129769d25f16babde501dcfc9",
+  "working_tree_status": "CLEAN",
+  "git_fsck_exit": 0,
+  "existing_source_files_overwritten": 0,
+  "missing_tracked_files_restored": [
+    ".env.example"
+  ],
+  "metadata": "Recovered HEAD/index and basic local Git configuration; original remote configuration was unavailable",
+  "no_further_broad_cleanup": true
+}

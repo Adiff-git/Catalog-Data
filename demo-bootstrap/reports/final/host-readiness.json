@@ -1,0 +1,6 @@
+{
+  "result": "PASS",
+  "backend": "http://127.0.0.1:18081",
+  "http_status": 200,
+  "response_body_recorded": false
+}
