@@ -1,2 +1,5 @@
-# Product images are stored as ordinary Git data files.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+# Product images remain ordinary binary Git blobs.
 images/product/*.webp binary
